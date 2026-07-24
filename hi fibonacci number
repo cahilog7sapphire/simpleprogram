@@ -1,0 +1,23 @@
+def fibonacci(n):
+    if n < 0:
+        return "Please enter a non-negative integer."
+    a, b = 0, 1
+    for _ in range(n):
+        a, b = b, a + b
+    return a
+
+print("hi im fibonacci")
+
+while True:
+    user_input = input("Enter a number please you can type "exit" tho)
+    
+    if user_input.lower() == 'exit':
+        print("Goodbye!")
+        break
+        
+    try:
+        n = int(user_input)
+        result = fibonacci(n)
+        print(f"fibonacci number at position {n} is: {result}\n")
+    except ValueError:
+        print("Invalid input. Please enter a whole number.\n")
